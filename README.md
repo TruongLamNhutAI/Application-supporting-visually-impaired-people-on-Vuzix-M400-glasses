@@ -77,6 +77,8 @@ python vassist_server.py
 ---
 
 ## 📸 Real-World System Demonstrations
+<img width="2094" height="1149" alt="currency_demo" src="https://github.com/user-attachments/assets/820e910d-8626-4fad-89de-5c24175b7eff" />
+<img width="629" height="392" alt="safety_mode" src="https://github.com/user-attachments/assets/cc89f27c-762a-4f55-98e3-ef41f0fd16ed" />
 
 ---
 
