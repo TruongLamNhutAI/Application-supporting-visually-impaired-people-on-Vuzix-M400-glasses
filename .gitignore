@@ -1,0 +1,20 @@
+# --- PYTHON SERVER ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# --- ANDROID STUDIO / GRADLE ---
+*.iml
+.gradle/
+local.properties
+/.idea/
+.DS_Store
+build/
+App/build/
+App/App/build/
+captures/
+.externalNativeBuild
+.cxx/
